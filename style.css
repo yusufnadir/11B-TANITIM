@@ -1,0 +1,29 @@
+body { margin: 0; background: #050a14; color: #e2e8f0; display: flex; flex-direction: column; min-height: 100vh; font-family: sans-serif; }
+header { display: flex; align-items: center; padding: 20px; gap: 20px; background: #0f172a; height: 120px; border-bottom: 2px solid #fbbf24; }
+.logo { height: 80px; width: 80px; object-fit: cover; border-radius: 50%; border: 2px solid #fbbf24; }
+.banner { height: 80px; flex-grow: 1; object-fit: cover; border-radius: 40px; border: 2px solid #fbbf24; }
+.container { display: flex; padding: 30px; gap: 30px; flex: 1; }
+nav { width: 220px; background: #1e293b; padding: 20px; border-radius: 30px; border: 1px solid #334155; }
+nav ul { padding: 0; margin: 0; }
+nav li { list-style: none; margin-bottom: 10px; }
+nav a { display: block; padding: 15px; color: #fff; text-decoration: none; border-radius: 15px; background: #0f172a; font-weight: bold; }
+nav a:hover { background: #fbbf24; color: #0f172a; }
+main { flex-grow: 1; background: #1e293b; padding: 40px; border-radius: 30px; }
+.ders-item { background: #0f172a; padding: 15px; margin: 10px 0; border-radius: 15px; border: 1px solid #334155; }
+footer { padding: 20px; text-align: center; color: #64748b; }
+.ogretmen {
+    background: #fbbf24;
+    color: #050a14;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: bold;
+    margin-left: 10px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.ders-item:hover .ogretmen {
+    background: #fff;
+    box-shadow: 0 0 10px #fbbf24;
+}

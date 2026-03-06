@@ -1,0 +1,22 @@
+/* Dersler için özel oval yapı */
+.ders-listesi {
+    list-style: none;
+    padding: 0;
+}
+
+.ders-listesi li {
+    background: #0f172a;
+    margin: 15px 0;
+    padding: 20px;
+    border-radius: 30px; /* Tam oval hatlar */
+    border: 2px solid #fbbf24;
+    font-weight: bold;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.ders-listesi li:hover {
+    background: #fbbf24;
+    color: #0f172a;
+    cursor: pointer;
+}
